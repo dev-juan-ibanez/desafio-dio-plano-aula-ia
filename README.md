@@ -50,8 +50,8 @@ Além disso, o desafio consolidou habilidades em Git/GitHub, Markdown e estrutur
 ## 👨‍💻 Créditos e Autoria
 - **Autor:** Juan Daniel Ferreira Ibanez
 - **Plataforma:** [Digital Innovation One (DIO)](https://web.dio.me/)
-- **Bootcamp:** [Nome do Bootcamp]
-- **Contato:** [Seu LinkedIn aqui]
+- **Formação:** [Formação AI for Teachers]
+- **Contato:** Linkedin: Juan Ibanez clique aqui e acesse (https://www.linkedin.com/in/juan-ibanez-df/)
 - **Ano:** 2026
 
 *Documentação gerada com o auxílio do Ecossistema de IA, conforme as diretrizes do Desafio de Projeto.*
